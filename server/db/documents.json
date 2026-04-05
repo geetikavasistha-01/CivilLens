@@ -2063,5 +2063,108 @@
       ]
     },
     "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "3a7cf3a6-5661-46c9-b1e0-c79ec5161191": {
+    "id": "3a7cf3a6-5661-46c9-b1e0-c79ec5161191",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T18:36:06.540Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines India's economic trajectory, highlighting stability, fiscal discipline, and sustained growth. The budget focuses on three kartavya: accelerating economic growth, fulfilling aspirations, and ensuring access to resources and opportunities. The government aims to transform aspiration into achievement, with a focus on the poor, underprivileged, and disadvantaged. The budget proposes interventions in six areas, including scaling up manufacturing in strategic sectors and ensuring long-term energy security.",
+      "keyPoints": [
+        "India's economic growth rate is around 7%",
+        "350 reforms have been rolled out since Independence Day 2025",
+        "Biopharma SHAKTI strategy with an outlay of ₹10,000 crores",
+        "Focus on three kartavya: economic growth, fulfilling aspirations, and access to resources",
+        "Proposals to scale up manufacturing in 7 strategic sectors"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "Guru Ravidas",
+          "type": "PERSON"
+        },
+        {
+          "name": "Prime Minister Modi",
+          "type": "PERSON"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Biopharma SHAKTI",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2025",
+            "event": "Independence Day",
+            "value": 350
+          },
+          {
+            "year": "2026",
+            "event": "Budget speech",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Economic growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Manufacturing sectors",
+            "value": 7
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "reform",
+          "count": 3
+        },
+        {
+          "word": "manufacturing",
+          "count": 2
+        }
+      ],
+      "riskFactors": [
+        "global economic uncertainty",
+        "trade disruptions"
+      ],
+      "recommendations": [
+        "increasing investment in strategic sectors",
+        "focusing on energy security and stability"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
   }
 }
