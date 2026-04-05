@@ -1,0 +1,2067 @@
+{
+  "c7cf9318-4694-4098-bb8e-2e32d98b99ec": {
+    "id": "c7cf9318-4694-4098-bb8e-2e32d98b99ec",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T14:59:44.519Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Biopharma sector",
+            "value": 10000
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        },
+        {
+          "word": "sector",
+          "count": 2
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade and multilateralism disruptions"
+      ],
+      "recommendations": [
+        "Increase investment in strategic sectors",
+        "Improve infrastructure and energy security"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "886f0533-643b-41bf-add5-63c791e4b81f": {
+    "id": "886f0533-643b-41bf-add5-63c791e4b81f",
+    "filename": "package.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:00:52.210Z",
+    "analysis": {
+      "summary": "The provided document is a JSON file containing information about a JavaScript module named civillens, including its version, scripts, dependencies, and devDependencies. The module uses various libraries such as React, React Router, and Recharts. The document does not contain any civic-related information but rather appears to be a configuration file for a web development project. The version numbers of the dependencies and devDependencies are specified, with the highest version being 18.2.0 for React and React DOM.",
+      "keyPoints": [
+        "The module is named civillens and has a version of 1.0.0",
+        "The module uses React, React Router, and Recharts",
+        "The module has devDependencies including Vite, Tailwind CSS, and Autoprefixer",
+        "The highest version number is 18.2.0 for React and React DOM",
+        "The module does not contain any civic-related information"
+      ],
+      "entities": [
+        {
+          "name": "civillens",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "React",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "Vite",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "dependencies",
+            "amount": 5,
+            "percentage": 50
+          },
+          {
+            "category": "devDependencies",
+            "amount": 5,
+            "percentage": 50
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024",
+            "event": "project initialization",
+            "value": 1
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "dependencies count",
+            "value": 4,
+            "unit": "count"
+          },
+          {
+            "metric": "devDependencies count",
+            "value": 5,
+            "unit": "count"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "JavaScript libraries",
+            "value": 4
+          },
+          {
+            "name": "development tools",
+            "value": 5
+          }
+        ],
+        "trends": [
+          {
+            "month": "Jan 2024",
+            "value": 1
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "react",
+          "count": 2
+        },
+        {
+          "word": "vite",
+          "count": 2
+        }
+      ],
+      "riskFactors": [
+        "dependency version conflicts",
+        "project complexity"
+      ],
+      "recommendations": [
+        "regularly update dependencies to ensure compatibility",
+        "use a package manager to manage dependencies"
+      ]
+    },
+    "textSnippet": "{\n  \"name\": \"civillens\",\n  \"version\": \"1.0.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\"\n  },\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"react-router-dom\": \"^6.22.0\",\n    \"recharts\": \"^2.10.0\"\n  },"
+  },
+  "30dad421-a983-4e7f-9706-b53a0c06611e": {
+    "id": "30dad421-a983-4e7f-9706-b53a0c06611e",
+    "filename": "test.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:13:18.755Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'document'. There are no specific civic-related details or data in this document. The document does not provide any meaningful information for analysis. It appears to be a placeholder or a test document.",
+      "keyPoints": [
+        "Single key-value pair",
+        "No civic-related data",
+        "Placeholder or test document"
+      ],
+      "entities": [
+        {
+          "name": "JSON",
+          "type": "TECHNOLOGY"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Unknown",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "Unknown",
+            "event": "No event",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "No metric",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "No distribution",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "Unknown",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        },
+        {
+          "word": "document",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Lack of data",
+        "Insufficient information"
+      ],
+      "recommendations": [
+        "Provide more data for analysis",
+        "Include civic-related information"
+      ]
+    },
+    "textSnippet": "{\"test\": \"document\"}\n"
+  },
+  "c860c0af-cf28-4bd2-865a-04e2b2fc162b": {
+    "id": "c860c0af-cf28-4bd2-865a-04e2b2fc162b",
+    "filename": "test.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:16:26.890Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'document'. There are no specific civic-related details or data in this document. The document does not provide any meaningful information for analysis. It appears to be a placeholder or a test document.",
+      "keyPoints": [
+        "Single key-value pair",
+        "No civic-related data",
+        "Placeholder or test document"
+      ],
+      "entities": [
+        {
+          "name": "JSON",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Unknown",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "Unknown",
+            "event": "No event",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "No metric",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "No distribution",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "Unknown",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Lack of data",
+        "Insufficient information"
+      ],
+      "recommendations": [
+        "Provide more data for analysis",
+        "Include civic-related information"
+      ]
+    },
+    "textSnippet": "{\"test\": \"document\"}\n"
+  },
+  "86aa1948-f90c-446f-888a-1e0c5cf09a01": {
+    "id": "86aa1948-f90c-446f-888a-1e0c5cf09a01",
+    "filename": "bag1.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:19:39.885Z",
+    "analysis": {
+      "summary": "The Budget at a Glance document provides an overview of the Indian government's receipts and expenditure for the financial years 2024-2025, 2025-2026, and 2026-2027. The total expenditure for 2026-2027 is estimated at ₹53,47,315 crore, with a total capital expenditure of ₹12,21,821 crore and an effective capital expenditure of ₹17,14,523 crore. The document also highlights the fiscal deficit, revenue deficit, and primary deficit for each year.",
+      "keyPoints": [
+        "Total expenditure for 2026-2027 estimated at ₹53,47,315 crore",
+        "Total capital expenditure for 2026-2027 estimated at ₹12,21,821 crore",
+        "Effective capital expenditure for 2026-2027 estimated at ₹17,14,523 crore",
+        "Fiscal deficit for 2026-2027 estimated at ₹1,57,443 crore",
+        "Revenue deficit for 2026-2027 estimated at ₹59,234 crore"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Revenue Expenditure",
+            "amount": 4125494,
+            "percentage": 77.1
+          },
+          {
+            "category": "Capital Expenditure",
+            "amount": 1221821,
+            "percentage": 22.9
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-2025",
+            "event": "Actuals",
+            "value": 4652867
+          },
+          {
+            "year": "2025-2026",
+            "event": "Revised Estimates",
+            "value": 4964842
+          },
+          {
+            "year": "2026-2027",
+            "event": "Budget Estimates",
+            "value": 5347315
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Fiscal Deficit",
+            "value": 1574431,
+            "unit": "crore"
+          },
+          {
+            "metric": "Revenue Deficit",
+            "value": 592344,
+            "unit": "crore"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "State's Share",
+            "value": 2543769
+          },
+          {
+            "name": "Grants/Loans",
+            "value": 378262
+          }
+        ],
+        "trends": [
+          {
+            "month": "2024-2025",
+            "value": 4652867
+          },
+          {
+            "month": "2025-2026",
+            "value": 4964842
+          },
+          {
+            "month": "2026-2027",
+            "value": 5347315
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "budget",
+          "count": 10
+        },
+        {
+          "word": "expenditure",
+          "count": 8
+        },
+        {
+          "word": "revenue",
+          "count": 6
+        }
+      ],
+      "riskFactors": [
+        "Fiscal deficit may exceed estimated amount",
+        "Revenue deficit may impact government's ability to fund capital expenditure"
+      ],
+      "recommendations": [
+        "Increase revenue collection to reduce fiscal deficit",
+        "Optimize capital expenditure to ensure effective use of resources"
+      ]
+    },
+    "textSnippet": "\n\nबजट का सार \nBUDGET AT A GLANCE \n2026-2027 \n बजट सार म\nें\n बजट की स\nं\nप\nू\nर्\nण\n बातों को इस ढ\nं\nग स\nे\n दर्ा\nण\nया गया \nहोता ह\nै\n ताकक इन्ह\nें\n आसानी स\nे\n समझा जा सक\nे\n। इस दस्ताव\nे\nज म\nें\n भारत \nसरकार की प्राकियों और व्यय क\nे\n साथ-साथ राजकोषीय घाटा (एफडी), \nराजस्व घाटा (आरडी), प्रभावी राजस्व घाटा (ई"
+  },
+  "f33faa52-45f9-4f8d-a1b6-3770d403c94e": {
+    "id": "f33faa52-45f9-4f8d-a1b6-3770d403c94e",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:20:32.489Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Biopharma SHAKTI",
+            "value": 10000
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "economic",
+          "count": 4
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade and multilateralism disruptions"
+      ],
+      "recommendations": [
+        "Scaling up manufacturing in strategic sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "b49cc580-1d38-49db-934f-a4f19e9f470f": {
+    "id": "b49cc580-1d38-49db-934f-a4f19e9f470f",
+    "filename": "allafs.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T15:21:06.747Z",
+    "analysis": {
+      "summary": "The document presents the Annual Financial Statement of the Central Government of India for the year 2026-2027. It provides a detailed breakdown of the government's revenue and expenditure, including tax revenue, non-tax revenue, and allocations for various sectors such as defense, education, and healthcare. The statement also includes revised estimates for the previous year and budget estimates for the current year.",
+      "keyPoints": [
+        "The government's tax revenue is estimated to be 3796381.72 crores in 2026-2027",
+        "The non-tax revenue is estimated to be 509998.52 crores in 2026-2027",
+        "The defense services allocation is 9992.91 crores in 2026-2027",
+        "The education, sports, art, and culture allocation is 2868.79 crores in 2026-2027",
+        "The medical and public health allocation is 2529.74 crores in 2026-2027"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "2026-2027",
+          "type": "DATE"
+        },
+        {
+          "name": "2024-2025",
+          "type": "DATE"
+        },
+        {
+          "name": "2025-2026",
+          "type": "DATE"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Tax Revenue",
+            "amount": 3796381.72,
+            "percentage": 0
+          },
+          {
+            "category": "Non-Tax Revenue",
+            "amount": 509998.52,
+            "percentage": 0
+          },
+          {
+            "category": "Defense Services",
+            "amount": 9992.91,
+            "percentage": 0
+          },
+          {
+            "category": "Education, Sports, Art, and Culture",
+            "amount": 2868.79,
+            "percentage": 0
+          },
+          {
+            "category": "Medical and Public Health",
+            "amount": 2529.74,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-2025",
+            "event": "Actuals",
+            "value": 0
+          },
+          {
+            "year": "2025-2026",
+            "event": "Revised Estimates",
+            "value": 0
+          },
+          {
+            "year": "2026-2027",
+            "event": "Budget Estimates",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Tax Revenue",
+            "value": 3796381.72,
+            "unit": "crores"
+          },
+          {
+            "metric": "Non-Tax Revenue",
+            "value": 509998.52,
+            "unit": "crores"
+          },
+          {
+            "metric": "Defense Services Allocation",
+            "value": 9992.91,
+            "unit": "crores"
+          },
+          {
+            "metric": "Education, Sports, Art, and Culture Allocation",
+            "value": 2868.79,
+            "unit": "crores"
+          },
+          {
+            "metric": "Medical and Public Health Allocation",
+            "value": 2529.74,
+            "unit": "crores"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Tax Revenue",
+            "value": 3796381.72
+          },
+          {
+            "name": "Non-Tax Revenue",
+            "value": 509998.52
+          },
+          {
+            "name": "Defense Services",
+            "value": 9992.91
+          },
+          {
+            "name": "Education, Sports, Art, and Culture",
+            "value": 2868.79
+          },
+          {
+            "name": "Medical and Public Health",
+            "value": 2529.74
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "revenue",
+          "count": 10
+        },
+        {
+          "word": "tax",
+          "count": 8
+        },
+        {
+          "word": "government",
+          "count": 5
+        },
+        {
+          "word": "India",
+          "count": 4
+        },
+        {
+          "word": "budget",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Economic instability",
+        "Tax evasion",
+        "Inefficient allocation of resources"
+      ],
+      "recommendations": [
+        "Increase tax revenue through efficient tax collection",
+        "Optimize allocation of resources to priority sectors",
+        "Implement policies to promote economic growth and stability"
+      ]
+    },
+    "textSnippet": "\n\n£ÉÉ®iÉ ºÉ®BÉEÉ®\nGOVERNMENT  OF  INDIA\nBÉäExpÉÒªÉ ºÉ®BÉEÉ®\nBÉEÉ\n2026-2027\nBÉEÉ\n ́ÉÉÉÌKÉBÉE ÉÊ ́ÉkÉÉÒªÉ ÉÊ ́É ́É®hÉ\nANNUAL FINANCIAL STATEMENT \nOF  THE\nCENTRAL GOVERNMENT\nFOR\n2026-2027\n(VÉèºÉÉ ºÉÆºÉn àÉå |ÉºiÉÖiÉ ÉÊBÉEªÉÉ MÉªÉÉ)\n(As laid before Parliament)\nÉÊ ́ÉKÉªÉ ºÉÚSÉÉÒ\nCONTENTS\nÉÊ ́É ́É®hÉ I - "
+  },
+  "901bffce-6f61-4119-bc35-4047925de93a": {
+    "id": "901bffce-6f61-4119-bc35-4047925de93a",
+    "filename": "allafs.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:34:24.655Z",
+    "analysis": {
+      "summary": "The document is the Annual Financial Statement of the Central Government of India for the year 2026-2027. It provides a detailed breakdown of the government's revenue and expenditure. The total tax revenue is estimated to be 4040408.65 crores, with the major components being Goods and Services Tax, Taxes on Income and Expenditure, and Taxes on Commodities and Services. The non-tax revenue is estimated to be 509998.53 crores, with the major components being Interest Receipts, Dividends and Profits, and Other Non-Tax Revenue.",
+      "keyPoints": [
+        "Total tax revenue estimated to be 4040408.65 crores",
+        "Goods and Services Tax is the largest component of tax revenue",
+        "Non-tax revenue estimated to be 509998.53 crores",
+        "Interest Receipts, Dividends and Profits are the major components of non-tax revenue",
+        "Total revenue estimated to be 4550407.18 crores"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "Ministry of Finance",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "2026-2027",
+          "type": "DATE"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Tax Revenue",
+            "amount": 4040408.65,
+            "percentage": 88.59
+          },
+          {
+            "category": "Non-Tax Revenue",
+            "amount": 509998.53,
+            "percentage": 11.21
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-2025",
+            "event": "Actuals",
+            "value": 3796381.72
+          },
+          {
+            "year": "2025-2026",
+            "event": "Budget Estimates",
+            "value": 4077772
+          },
+          {
+            "year": "2026-2027",
+            "event": "Budget Estimates",
+            "value": 4040408.65
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Total Revenue",
+            "value": 4550407.18,
+            "unit": "crores"
+          },
+          {
+            "metric": "Total Expenditure",
+            "value": 4550407.18,
+            "unit": "crores"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Goods and Services Tax",
+            "value": 1032436.43
+          },
+          {
+            "name": "Taxes on Income and Expenditure",
+            "value": 2169740.34
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 4040408.65
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "tax",
+          "count": 15
+        },
+        {
+          "word": "revenue",
+          "count": 10
+        },
+        {
+          "word": "government",
+          "count": 5
+        }
+      ],
+      "riskFactors": [
+        "Economic downturn",
+        "Tax evasion",
+        "Inflation"
+      ],
+      "recommendations": [
+        "Increase tax revenue through efficient tax collection",
+        "Reduce non-essential expenditure",
+        "Invest in education and healthcare"
+      ]
+    },
+    "textSnippet": "\n\n£ÉÉ®iÉ ºÉ®BÉEÉ®\nGOVERNMENT  OF  INDIA\nBÉäExpÉÒªÉ ºÉ®BÉEÉ®\nBÉEÉ\n2026-2027\nBÉEÉ\n ́ÉÉÉÌKÉBÉE ÉÊ ́ÉkÉÉÒªÉ ÉÊ ́É ́É®hÉ\nANNUAL FINANCIAL STATEMENT \nOF  THE\nCENTRAL GOVERNMENT\nFOR\n2026-2027\n(VÉèºÉÉ ºÉÆºÉn àÉå |ÉºiÉÖiÉ ÉÊBÉEªÉÉ MÉªÉÉ)\n(As laid before Parliament)\nÉÊ ́ÉKÉªÉ ºÉÚSÉÉÒ\nCONTENTS\nÉÊ ́É ́É®hÉ I - "
+  },
+  "70b9a180-fa41-4d40-a981-2e4f4de51a10": {
+    "id": "70b9a180-fa41-4d40-a981-2e4f4de51a10",
+    "filename": "bag1.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:35:01.162Z",
+    "analysis": {
+      "summary": "The Budget at a Glance document presents an overview of the Indian government's budget for the fiscal year 2026-2027. The total expenditure is estimated at ₹53,47,315 crore, with a revenue deficit of ₹59,234 crore and a fiscal deficit of ₹1,69,576 crore. The document also provides details on the allocation of resources to states and union territories, as well as the government's capital expenditure and effective capital expenditure.",
+      "keyPoints": [
+        "Total expenditure estimated at ₹53,47,315 crore",
+        "Revenue deficit of ₹59,234 crore",
+        "Fiscal deficit of ₹1,69,576 crore",
+        "Total resources transferred to states and union territories estimated at ₹25,43,769 crore",
+        "Capital expenditure estimated at ₹12,21,821 crore"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Revenue Expenditure",
+            "amount": 4125494,
+            "percentage": 77.1
+          },
+          {
+            "category": "Capital Expenditure",
+            "amount": 1221821,
+            "percentage": 22.9
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-25",
+            "event": "Actual Expenditure",
+            "value": 4652867
+          },
+          {
+            "year": "2025-26",
+            "event": "Revised Estimate",
+            "value": 4964842
+          },
+          {
+            "year": "2026-27",
+            "event": "Budget Estimate",
+            "value": 5347315
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Revenue Deficit",
+            "value": 592344,
+            "unit": "crore"
+          },
+          {
+            "metric": "Fiscal Deficit",
+            "value": 1695768,
+            "unit": "crore"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "States and Union Territories",
+            "value": 2543769
+          }
+        ],
+        "trends": [
+          {
+            "month": "2024-25",
+            "value": 4652867
+          },
+          {
+            "month": "2025-26",
+            "value": 4964842
+          },
+          {
+            "month": "2026-27",
+            "value": 5347315
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "budget",
+          "count": 5
+        },
+        {
+          "word": "expenditure",
+          "count": 4
+        },
+        {
+          "word": "revenue",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Fiscal deficit may exceed estimated amount",
+        "Revenue deficit may impact government's ability to allocate resources"
+      ],
+      "recommendations": [
+        "Increase revenue collection to reduce fiscal deficit",
+        "Optimize allocation of resources to prioritize key sectors"
+      ]
+    },
+    "textSnippet": "\n\nबजट का सार \nBUDGET AT A GLANCE \n2026-2027 \n बजट सार म\nें\n बजट की स\nं\nप\nू\nर्\nण\n बातों को इस ढ\nं\nग स\nे\n दर्ा\nण\nया गया \nहोता ह\nै\n ताकक इन्ह\nें\n आसानी स\nे\n समझा जा सक\nे\n। इस दस्ताव\nे\nज म\nें\n भारत \nसरकार की प्राकियों और व्यय क\nे\n साथ-साथ राजकोषीय घाटा (एफडी), \nराजस्व घाटा (आरडी), प्रभावी राजस्व घाटा (ई"
+  },
+  "7b3e3266-a652-4422-81d2-4029f8b35b08": {
+    "id": "7b3e3266-a652-4422-81d2-4029f8b35b08",
+    "filename": "bag1.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:38:46.783Z",
+    "analysis": {
+      "summary": "The Budget at a Glance document presents an overview of the Indian government's budget for the fiscal year 2026-2027. The total expenditure is estimated at ₹53,47,315 crore, with a total capital expenditure of ₹12,21,821 crore and an effective capital expenditure of ₹17,14,523 crore. The document also highlights the fiscal deficit, revenue deficit, and primary deficit, which are estimated at ₹15,58,492 crore, ₹5,92,344 crore, and ₹3,93,722 crore, respectively.",
+      "keyPoints": [
+        "Total expenditure estimated at ₹53,47,315 crore",
+        "Total capital expenditure estimated at ₹12,21,821 crore",
+        "Effective capital expenditure estimated at ₹17,14,523 crore",
+        "Fiscal deficit estimated at ₹15,58,492 crore",
+        "Revenue deficit estimated at ₹5,92,344 crore",
+        "Primary deficit estimated at ₹3,93,722 crore"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Revenue Expenditure",
+            "amount": 4125494,
+            "percentage": 77.1
+          },
+          {
+            "category": "Capital Expenditure",
+            "amount": 1221821,
+            "percentage": 22.9
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-2025",
+            "event": "Actuals",
+            "value": 4652867
+          },
+          {
+            "year": "2025-2026",
+            "event": "Revised Estimates",
+            "value": 4964842
+          },
+          {
+            "year": "2026-2027",
+            "event": "Budget Estimates",
+            "value": 5347315
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Fiscal Deficit",
+            "value": 1558492,
+            "unit": "crore"
+          },
+          {
+            "metric": "Revenue Deficit",
+            "value": 592344,
+            "unit": "crore"
+          },
+          {
+            "metric": "Primary Deficit",
+            "value": 393722,
+            "unit": "crore"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Revenue Receipts",
+            "value": 3533150
+          },
+          {
+            "name": "Capital Receipts",
+            "value": 1814165
+          }
+        ],
+        "trends": [
+          {
+            "month": "April 2024",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "budget",
+          "count": 10
+        },
+        {
+          "word": "expenditure",
+          "count": 8
+        },
+        {
+          "word": "revenue",
+          "count": 7
+        }
+      ],
+      "riskFactors": [
+        "Fiscal deficit may exceed estimates",
+        "Revenue deficit may impact government's ability to fund capital expenditure"
+      ],
+      "recommendations": [
+        "Monitor fiscal deficit and revenue deficit closely",
+        "Increase revenue receipts to reduce dependence on borrowings"
+      ]
+    },
+    "textSnippet": "\n\nबजट का सार \nBUDGET AT A GLANCE \n2026-2027 \n बजट सार म\nें\n बजट की स\nं\nप\nू\nर्\nण\n बातों को इस ढ\nं\nग स\nे\n दर्ा\nण\nया गया \nहोता ह\nै\n ताकक इन्ह\nें\n आसानी स\nे\n समझा जा सक\nे\n। इस दस्ताव\nे\nज म\nें\n भारत \nसरकार की प्राकियों और व्यय क\nे\n साथ-साथ राजकोषीय घाटा (एफडी), \nराजस्व घाटा (आरडी), प्रभावी राजस्व घाटा (ई"
+  },
+  "0bf7c9aa-d365-4f41-9c01-d389454f5e93": {
+    "id": "0bf7c9aa-d365-4f41-9c01-d389454f5e93",
+    "filename": "test1.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:44:15.336Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc1'. There is no substantial information to analyze. The document lacks relevant data for a comprehensive analysis. It does not provide any meaningful insights or details about civic-related matters. The document's content is extremely limited.",
+      "keyPoints": [
+        "The document is a JSON object",
+        "It contains a single key-value pair",
+        "The key is 'test'",
+        "The value is 'doc1'",
+        "The document lacks substantial information"
+      ],
+      "entities": [
+        {
+          "name": "doc1",
+          "type": "OTHER"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Not Applicable",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "Not Applicable",
+            "event": "No events",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Not Applicable",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Not Applicable",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "Not Applicable",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Lack of information",
+        "Insufficient data"
+      ],
+      "recommendations": [
+        "Provide more detailed information",
+        "Include relevant civic data"
+      ]
+    },
+    "textSnippet": "{\"test\": \"doc1\"}\n"
+  },
+  "51b505f4-3e1d-4b41-ae6b-140c7f6390da": {
+    "id": "51b505f4-3e1d-4b41-ae6b-140c7f6390da",
+    "filename": "test2.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:44:15.995Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc2'. There is no significant civic information present in the document. The document does not provide any meaningful data for analysis. It appears to be a minimal or test JSON object.",
+      "keyPoints": [
+        "Single key-value pair",
+        "No civic information",
+        "Minimal JSON object",
+        "No significant data",
+        "Test document"
+      ],
+      "entities": [],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [],
+        "timeline": [],
+        "keyMetrics": [],
+        "distribution": [],
+        "trends": []
+      },
+      "wordFrequency": [],
+      "riskFactors": [],
+      "recommendations": []
+    },
+    "textSnippet": "{\"test\": \"doc2\"}\n"
+  },
+  "756c0966-9bc6-4112-8843-2a809891d36b": {
+    "id": "756c0966-9bc6-4112-8843-2a809891d36b",
+    "filename": "test1.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:45:11.995Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc1'. There is no significant civic information present in the document. The document does not provide any meaningful data for analysis. The content of the document is extremely limited. The document lacks substantial information to draw any conclusions.",
+      "keyPoints": [
+        "Single key-value pair",
+        "Key is 'test'",
+        "Value is 'doc1'",
+        "No civic information",
+        "Limited content"
+      ],
+      "entities": [
+        {
+          "name": "doc1",
+          "type": "OTHER"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "None",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "None",
+            "event": "No events",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "None",
+            "value": 0,
+            "unit": "None"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "None",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "None",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        },
+        {
+          "word": "doc1",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Lack of information",
+        "Insufficient data"
+      ],
+      "recommendations": [
+        "Provide more detailed information",
+        "Include relevant civic data"
+      ]
+    },
+    "textSnippet": "{\"test\": \"doc1\"}\n"
+  },
+  "0f8ab3af-527c-4bc5-919d-3f3a6d467442": {
+    "id": "0f8ab3af-527c-4bc5-919d-3f3a6d467442",
+    "filename": "test2.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:45:12.782Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc2'. There is no substantial information or data to analyze. The document does not contain any meaningful civic data or content. It appears to be a test or placeholder document. The document lacks specific details or numbers to extract.",
+      "keyPoints": [
+        "Single key-value pair",
+        "No substantial information",
+        "Lack of civic data",
+        "Test or placeholder document",
+        "No extractable numbers"
+      ],
+      "entities": [],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [],
+        "timeline": [],
+        "keyMetrics": [],
+        "distribution": [],
+        "trends": []
+      },
+      "wordFrequency": [],
+      "riskFactors": [],
+      "recommendations": []
+    },
+    "textSnippet": "{\"test\": \"doc2\"}\n"
+  },
+  "1b48edec-d86b-4862-b3f3-24d33b8889e3": {
+    "id": "1b48edec-d86b-4862-b3f3-24d33b8889e3",
+    "filename": "test1.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:46:26.194Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc1'. There is no substantial information or data to analyze. The document lacks context and content. It does not provide any meaningful insights or findings. The purpose of the document is unclear.",
+      "keyPoints": [
+        "Single key-value pair",
+        "Lack of context",
+        "No substantial information",
+        "Unclear purpose",
+        "Insufficient data"
+      ],
+      "entities": [
+        {
+          "name": "doc1",
+          "type": "OTHER"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Unknown",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "Unknown",
+            "event": "No event",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "No metric",
+            "value": 0,
+            "unit": "Unknown"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "No distribution",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "Unknown",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Lack of information",
+        "Unclear purpose"
+      ],
+      "recommendations": [
+        "Provide more context",
+        "Include substantial information"
+      ]
+    },
+    "textSnippet": "{\"test\": \"doc1\"}\n"
+  },
+  "5a7dcff0-406e-44f9-be46-fcdd01506401": {
+    "id": "5a7dcff0-406e-44f9-be46-fcdd01506401",
+    "filename": "test2.json",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:46:27.294Z",
+    "analysis": {
+      "summary": "The provided document is a JSON object with a single key-value pair, containing the key 'test' and the value 'doc2'. There is no significant civic information in this document. The document does not provide any meaningful data or insights. It appears to be a minimal or test document. The content is very limited.",
+      "keyPoints": [
+        "Single key-value pair",
+        "No civic information",
+        "Limited content",
+        "Test document",
+        "No significant data"
+      ],
+      "entities": [
+        {
+          "name": "doc2",
+          "type": "OTHER"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Other",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Unknown",
+            "amount": 0,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "Unknown",
+            "event": "No events",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "No metrics",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "No distribution",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "Unknown",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "test",
+          "count": 1
+        }
+      ],
+      "riskFactors": [
+        "Limited information",
+        "Lack of data"
+      ],
+      "recommendations": [
+        "Provide more context",
+        "Include relevant civic information"
+      ]
+    },
+    "textSnippet": "{\"test\": \"doc2\"}\n"
+  },
+  "e07f9fad-3bc9-424d-b623-e72b1cece529": {
+    "id": "e07f9fad-3bc9-424d-b623-e72b1cece529",
+    "filename": "bag1.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:49:08.563Z",
+    "analysis": {
+      "summary": "The Budget at a Glance document provides an overview of the Indian government's receipts and expenditure for the financial year 2026-2027. The total expenditure is estimated at ₹53,47,315 crore, with a total capital expenditure of ₹12,21,821 crore and an effective capital expenditure of ₹17,14,523 crore. The document also highlights the fiscal deficit, revenue deficit, and primary deficit, which are estimated to be ₹15,58,492 crore, ₹59,234 crore, and ₹4,02,119 crore, respectively.",
+      "keyPoints": [
+        "Total expenditure estimated at ₹53,47,315 crore",
+        "Total capital expenditure estimated at ₹12,21,821 crore",
+        "Effective capital expenditure estimated at ₹17,14,523 crore",
+        "Fiscal deficit estimated at ₹15,58,492 crore",
+        "Revenue deficit estimated at ₹59,234 crore",
+        "Primary deficit estimated at ₹4,02,119 crore"
+      ],
+      "entities": [
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "NEUTRAL",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Revenue Expenditure",
+            "amount": 4125494,
+            "percentage": 77.1
+          },
+          {
+            "category": "Capital Expenditure",
+            "amount": 1221821,
+            "percentage": 22.9
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2024-2025",
+            "event": "Actuals",
+            "value": 4652867
+          },
+          {
+            "year": "2025-2026",
+            "event": "Revised Estimates",
+            "value": 4964842
+          },
+          {
+            "year": "2026-2027",
+            "event": "Budget Estimates",
+            "value": 5347315
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Fiscal Deficit",
+            "value": 1558492,
+            "unit": "crore"
+          },
+          {
+            "metric": "Revenue Deficit",
+            "value": 592344,
+            "unit": "crore"
+          },
+          {
+            "metric": "Primary Deficit",
+            "value": 402119,
+            "unit": "crore"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Revenue Receipts",
+            "value": 3533150
+          },
+          {
+            "name": "Capital Receipts",
+            "value": 1814165
+          }
+        ],
+        "trends": [
+          {
+            "month": "2024-2025",
+            "value": 4652867
+          },
+          {
+            "month": "2025-2026",
+            "value": 4964842
+          },
+          {
+            "month": "2026-2027",
+            "value": 5347315
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "budget",
+          "count": 5
+        },
+        {
+          "word": "expenditure",
+          "count": 4
+        },
+        {
+          "word": "revenue",
+          "count": 4
+        }
+      ],
+      "riskFactors": [
+        "Fiscal deficit may exceed estimated amount",
+        "Revenue deficit may impact government's ability to fund capital expenditure"
+      ],
+      "recommendations": [
+        "Monitor fiscal deficit and take corrective measures to ensure it remains within estimated amount",
+        "Review revenue deficit and explore ways to increase revenue receipts"
+      ]
+    },
+    "textSnippet": "\n\nबजट का सार \nBUDGET AT A GLANCE \n2026-2027 \n बजट सार म\nें\n बजट की स\nं\nप\nू\nर्\nण\n बातों को इस ढ\nं\nग स\nे\n दर्ा\nण\nया गया \nहोता ह\nै\n ताकक इन्ह\nें\n आसानी स\nे\n समझा जा सक\nे\n। इस दस्ताव\nे\nज म\nें\n भारत \nसरकार की प्राकियों और व्यय क\nे\n साथ-साथ राजकोषीय घाटा (एफडी), \nराजस्व घाटा (आरडी), प्रभावी राजस्व घाटा (ई"
+  },
+  "30067958-a7f7-4b0f-a458-016df0ea6537": {
+    "id": "30067958-a7f7-4b0f-a458-016df0ea6537",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T16:49:45.016Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to Infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "Biopharma SHAKTI",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "National Institutes of Pharmaceutical Education and Research (NIPER)",
+          "type": "ORGANIZATION"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Sectoral allocation",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "economic",
+          "count": 4
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade disruptions",
+        "Supply chain disruptions"
+      ],
+      "recommendations": [
+        "Increase investment in strategic sectors",
+        "Improve infrastructure",
+        "Enhance energy security"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "38f2a28f-3995-4fb7-8224-98a3e16ab6b4": {
+    "id": "38f2a28f-3995-4fb7-8224-98a3e16ab6b4",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T17:05:55.416Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines India's economic trajectory, highlighting stability, fiscal discipline, and sustained growth. The budget focuses on three kartavya: accelerating economic growth, fulfilling aspirations, and ensuring access to resources and opportunities. The government aims to transform aspiration into achievement, with a focus on the poor, underprivileged, and disadvantaged. The budget proposes interventions in six areas, including scaling up manufacturing in strategic sectors and ensuring long-term energy security.",
+      "keyPoints": [
+        "India's economic growth rate is around 7%",
+        "The government has pursued structural reforms, fiscal prudence, and monetary stability",
+        "The budget focuses on three kartavya: accelerating economic growth, fulfilling aspirations, and ensuring access to resources and opportunities",
+        "The government aims to transform aspiration into achievement, with a focus on the poor, underprivileged, and disadvantaged",
+        "The budget proposes interventions in six areas, including scaling up manufacturing in strategic sectors"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Economic growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Poor and underprivileged",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "economic",
+          "count": 4
+        },
+        {
+          "word": "India",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade and multilateralism disruptions"
+      ],
+      "recommendations": [
+        "Scaling up manufacturing in strategic sectors",
+        "Ensuring long-term energy security and stability"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "9d7ce4e1-52d1-427e-a937-9a48a9bebc3f": {
+    "id": "9d7ce4e1-52d1-427e-a937-9a48a9bebc3f",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T17:11:37.241Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to Infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Biopharma SHAKTI",
+            "value": 10000
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "economic",
+          "count": 4
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade disruptions"
+      ],
+      "recommendations": [
+        "Increase investment in strategic sectors",
+        "Improve infrastructure and energy security"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "a6de758c-d0e1-496a-b679-de57167044b7": {
+    "id": "a6de758c-d0e1-496a-b679-de57167044b7",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T17:18:00.203Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Sectoral allocation",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        },
+        {
+          "word": "infrastructure",
+          "count": 2
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade disruptions"
+      ],
+      "recommendations": [
+        "Increase investment in strategic sectors",
+        "Improve infrastructure to support economic growth"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  },
+  "15ee8154-6eee-4321-9f05-addd44d247fe": {
+    "id": "15ee8154-6eee-4321-9f05-addd44d247fe",
+    "filename": "budget_speech.pdf",
+    "status": "COMPLETED",
+    "uploadedAt": "2026-04-05T17:18:52.731Z",
+    "analysis": {
+      "summary": "The Budget 2026-2027 speech by Nirmala Sitharaman, Minister of Finance, outlines the government's vision for India's economic growth, focusing on three kartavya: accelerating and sustaining economic growth, fulfilling aspirations and building capacity, and ensuring access to resources and opportunities for all. The budget proposes various interventions, including scaling up manufacturing in strategic sectors, rejuvenating legacy industrial sectors, and developing city economic regions. The government aims to achieve a high growth rate of around 7% and make substantial strides in poverty reduction.",
+      "keyPoints": [
+        "Three kartavya: accelerate and sustain economic growth, fulfil aspirations and build capacity, and ensure access to resources and opportunities",
+        "Scaling up manufacturing in 7 strategic and frontier sectors",
+        "Rejuvenating legacy industrial sectors",
+        "Creating Champion MSMEs",
+        "Delivering a powerful push to infrastructure",
+        "Ensuring long-term energy security and stability"
+      ],
+      "entities": [
+        {
+          "name": "Nirmala Sitharaman",
+          "type": "PERSON"
+        },
+        {
+          "name": "India",
+          "type": "LOCATION"
+        },
+        {
+          "name": "Government of India",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "February 1, 2026",
+          "type": "DATE"
+        },
+        {
+          "name": "₹ 10,000 crores",
+          "type": "MONEY"
+        }
+      ],
+      "sentiment": "POSITIVE",
+      "category": "Budget",
+      "chartData": {
+        "budgetAllocation": [
+          {
+            "category": "Manufacturing",
+            "amount": 10000,
+            "percentage": 0
+          }
+        ],
+        "timeline": [
+          {
+            "year": "2026-2027",
+            "event": "Budget proposal",
+            "value": 0
+          }
+        ],
+        "keyMetrics": [
+          {
+            "metric": "Growth rate",
+            "value": 7,
+            "unit": "percent"
+          }
+        ],
+        "distribution": [
+          {
+            "name": "Sectoral allocation",
+            "value": 0
+          }
+        ],
+        "trends": [
+          {
+            "month": "February 2026",
+            "value": 0
+          }
+        ]
+      },
+      "wordFrequency": [
+        {
+          "word": "growth",
+          "count": 5
+        },
+        {
+          "word": "manufacturing",
+          "count": 3
+        },
+        {
+          "word": "infrastructure",
+          "count": 2
+        }
+      ],
+      "riskFactors": [
+        "Global economic uncertainty",
+        "Trade disruptions"
+      ],
+      "recommendations": [
+        "Increase investment in strategic sectors",
+        "Improve infrastructure to support economic growth"
+      ]
+    },
+    "textSnippet": "\n\nGOVERNMENT OF INDIA\nBUDGET 2026-2027\nSPEECH\nOF\nNIRMALA SITHARAMAN\nMINISTER  OF  FINANCE\nFebruary  1,   2026\n\n\n\n \nCONTENTS \n \nPage No. \nIntroduction 1 \n                                                          PART - A                                          \nYuva Shakti and 3 kartavya 2 \nReform E"
+  }
+}
