@@ -7,7 +7,7 @@ import KeyFindings from '../components/KeyFindings';
 import EntitiesPanel from '../components/EntitiesPanel';
 import ChatBar from '../components/ChatBar';
 import EmptyState from '../components/EmptyState';
-import { fetchDocuments, uploadDocument, fetchDocument } from '../services/api';
+import { fetchDocuments, uploadDocument, fetchDocument, deleteDocument } from '../services/api';
 
 // Lazy load Plotly for performance
 const Plot = lazy(() => import('react-plotly.js'));
@@ -331,11 +331,20 @@ const Dashboard = () => {
 
   const loadDocuments = async () => {
     try {
+      const token = localStorage.getItem('civillens_token');
+      if (!token) {
+        navigate('/login');
+        return;
+      }
       const docs = await fetchDocuments();
       console.log('Loaded documents:', docs.length, docs);
       setDocuments(docs);
     } catch (err) {
       console.error('Failed to load documents:', err);
+      if (err.message === 'Unauthorized') {
+        // Already handled by api.js, just ensure we're on login page
+        navigate('/login');
+      }
     }
   };
 
@@ -352,15 +361,23 @@ const Dashboard = () => {
       const result = await uploadDocument(fileArray);
       console.log('Upload result:', result);
       
-      if (result.documents && result.documents.length > 0) {
+      // Check if result exists and has documents
+      if (result && result.documents && Array.isArray(result.documents) && result.documents.length > 0) {
         setDocuments(prev => [...result.documents, ...prev]);
-        setSelectedDocument(result.documents[0]);
+        
+        // Safely access the first document
+        const firstDoc = result.documents[0];
+        if (firstDoc) {
+          setSelectedDocument(firstDoc);
+        }
         
         if (result.errors && result.errors.length > 0) {
           console.warn('Some uploads failed:', result.errors);
         }
-      } else if (result.errors) {
+      } else if (result && result.errors && Array.isArray(result.errors) && result.errors.length > 0) {
         alert('Upload failed: ' + result.errors.map(e => e.error).join(', '));
+      } else {
+        alert('Upload failed: No documents were processed');
       }
     } catch (err) {
       console.error('Upload failed:', err);
@@ -375,11 +392,7 @@ const Dashboard = () => {
   const handleDelete = async (id) => {
     if (!confirm('Delete this document?')) return;
     try {
-      const res = await fetch(`/api/documents/${id}`, { 
-        method: 'DELETE',
-        headers: { 'Authorization': `Bearer ${localStorage.getItem('civillens_token')}` }
-      });
-      if (!res.ok) throw new Error('Delete failed');
+      await deleteDocument(id);
       setDocuments(prev => prev.filter(d => d.id !== id));
       if (selectedDocument?.id === id) setSelectedDocument(null);
     } catch (err) {

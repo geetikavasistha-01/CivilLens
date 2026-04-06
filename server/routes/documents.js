@@ -6,7 +6,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { extractText } from '../services/pdfExtractor.js';
 import { analyzeDocument } from '../services/groqService.js';
-import { storeDocument, deleteDocument } from '../services/vectorStore.js';
+import { saveDocument, deleteDocument, getAllDocuments } from '../db/documentsDb.js';
+import { storeDocumentChunks, deleteDocumentChunks } from '../services/chromaService.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DB_FILE = path.join(__dirname, '../db/documents.json');
@@ -27,14 +28,22 @@ const saveDB = (data) => {
 };
 
 router.post('/upload', upload.array('files', 10), async (req, res) => {
+  console.log('[UPLOAD] Received upload request');
+  console.log('[UPLOAD] Files:', req.files?.length || 0);
+  console.log('[UPLOAD] Content-Type:', req.headers['content-type']);
+  
   try {
-    if (!req.files || req.files.length === 0) return res.status(400).json({ error: 'No files provided' });
+    if (!req.files || req.files.length === 0) {
+      console.log('[UPLOAD] No files provided');
+      return res.status(400).json({ error: 'No files provided' });
+    }
 
     const results = [];
     const errors = [];
 
     for (const file of req.files) {
       try {
+        console.log(`[UPLOAD] Processing file: ${file.originalname}`);
         const docId = uuidv4();
         const text = await extractText(file.buffer, file.originalname);
 
@@ -43,9 +52,9 @@ router.post('/upload', upload.array('files', 10), async (req, res) => {
           continue;
         }
 
+        console.log(`[UPLOAD] Analyzing document...`);
         const analysis = await analyzeDocument(text);
-        storeDocument(docId, text, { filename: file.originalname });
-
+        
         const db = loadDB();
         db[docId] = {
           id: docId,
@@ -54,18 +63,44 @@ router.post('/upload', upload.array('files', 10), async (req, res) => {
           uploadedAt: new Date().toISOString(),
           analysis,
           textSnippet: text.slice(0, 300),
+          textLength: text.length
         };
         saveDB(db);
+        
+        // Also save to documentsDb for compatibility
+        try {
+          saveDocument(db[docId]);
+          console.log(`[UPLOAD] Document saved to documentsDb: ${docId}`);
+        } catch (dbErr) {
+          console.error(`[UPLOAD] Error saving to documentsDb:`, dbErr);
+          throw dbErr;
+        }
+        
+        // Store chunks in vector store for semantic search
+        try {
+          console.log(`[UPLOAD] Storing document chunks in vector store...`);
+          await storeDocumentChunks(docId, text, {
+            filename: file.originalname,
+            uploadedAt: db[docId].uploadedAt
+          });
+          console.log(`[UPLOAD] Chunks stored successfully`);
+        } catch (vectorErr) {
+          console.error(`[UPLOAD] Error storing chunks:`, vectorErr);
+          // Don't throw here - continue with the upload even if vector store fails
+        }
+        
         results.push(db[docId]);
+        console.log(`[UPLOAD] Document saved: ${docId}`);
       } catch (err) {
-        console.error(`Upload error for ${file.originalname}:`, err);
+        console.error(`[UPLOAD] Error for ${file.originalname}:`, err);
         errors.push({ filename: file.originalname, error: err.message });
       }
     }
 
+    console.log(`[UPLOAD] Complete. Success: ${results.length}, Errors: ${errors.length}`);
     res.json({ documents: results, errors, count: results.length });
   } catch (err) {
-    console.error('Upload error:', err);
+    console.error('[UPLOAD] Fatal error:', err);
     res.status(500).json({ error: err.message });
   }
 });
@@ -84,12 +119,22 @@ router.get('/:id', (req, res) => {
   res.json(db[req.params.id]);
 });
 
-router.delete('/:id', (req, res) => {
+router.delete('/:id', async (req, res) => {
   const db = loadDB();
   if (!db[req.params.id]) return res.status(404).json({ error: 'Not found' });
+  
+  // Delete from both stores
   deleteDocument(req.params.id);
   delete db[req.params.id];
   saveDB(db);
+  
+  // Delete chunks from vector store
+  try {
+    await deleteDocumentChunks(req.params.id);
+  } catch (err) {
+    console.error('Error deleting chunks from vector store:', err);
+  }
+  
   res.json({ message: 'Deleted' });
 });
 

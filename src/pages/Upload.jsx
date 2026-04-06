@@ -23,14 +23,23 @@ const Upload = () => {
     }, 200);
 
     try {
-      await uploadDocument(file);
-      setUploadProgress(100);
-      setTimeout(() => {
-        navigate('/dashboard');
-      }, 1000);
+      const result = await uploadDocument(file);
+      console.log('Upload result:', result);
+      
+      // Check if upload was successful
+      if (result && result.documents && Array.isArray(result.documents) && result.documents.length > 0) {
+        setUploadProgress(100);
+        setTimeout(() => {
+          navigate('/dashboard');
+        }, 1000);
+      } else if (result && result.errors && Array.isArray(result.errors) && result.errors.length > 0) {
+        alert('Upload failed: ' + result.errors.map(e => e.error).join(', '));
+      } else {
+        alert('Upload failed: No documents were processed');
+      }
     } catch (error) {
       console.error('Upload failed:', error);
-      alert('Upload failed. Please try again.');
+      alert('Upload failed: ' + (error.message || 'Please try again.'));
     } finally {
       clearInterval(progressInterval);
       setIsUploading(false);

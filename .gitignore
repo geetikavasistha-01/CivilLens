@@ -1,5 +1,42 @@
-node_modules
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
 .env
 .env.local
 .env.*.local
 server/.env
+
+# Build artifacts
+dist/
+build/
+*.log
+
+# Database files (may contain sensitive document data)
+server/db/documents.json
+server/db/vectorStore.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Lock files (optional - remove if you want to track them)
+# package-lock.json
+# server/package-lock.json

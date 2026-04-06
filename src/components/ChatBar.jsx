@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { askQuestion } from '../services/api';
 
-const ChatBar = ({ documentId }) => {
+const ChatBar = ({ documentId, onQuestionAsked }) => {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -12,13 +12,19 @@ const ChatBar = ({ documentId }) => {
 
     const userMessage = { role: 'user', content: input };
     setMessages(prev => [...prev, userMessage]);
+    const questionText = input;
     setInput('');
     setIsLoading(true);
 
     try {
-      const response = await askQuestion(documentId, input);
+      const response = await askQuestion(documentId, questionText);
       const aiMessage = { role: 'assistant', content: response.answer };
       setMessages(prev => [...prev, aiMessage]);
+      
+      // Increment queries counter on successful response
+      if (onQuestionAsked && response.success !== false) {
+        onQuestionAsked();
+      }
     } catch (error) {
       const errorMessage = { role: 'assistant', content: 'Sorry, I encountered an error processing your question.' };
       setMessages(prev => [...prev, errorMessage]);

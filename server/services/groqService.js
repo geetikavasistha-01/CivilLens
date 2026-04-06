@@ -55,7 +55,10 @@ export const answerQuestion = async (text, question) => {
     messages: [
       {
         role: 'system',
-        content: `Answer questions based ONLY on this document. Be specific and cite numbers.\n\nDocument:\n${text.slice(0, 7000)}` 
+        content: `Answer questions based ONLY on this document. Be specific and cite numbers.
+
+Document:
+${text.slice(0, 7000)}` 
       },
       { role: 'user', content: question }
     ],

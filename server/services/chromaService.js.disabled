@@ -1,0 +1,327 @@
+import { ChromaClient } from 'chromadb';
+import { Groq } from 'groq-sdk';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// Initialize Chroma client with persistent storage
+const client = new ChromaClient({
+  path: process.env.CHROMA_URL || 'http://localhost:8000'
+});
+
+// Initialize Groq for embeddings (using LLaMA for text embedding via API)
+const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+
+/**
+ * Generate embeddings using Groq API
+ * Note: Groq doesn't have a direct embedding endpoint, so we use a workaround
+ * with the chat completion to get vector representations
+ */
+export async function generateEmbedding(text) {
+  try {
+    // Truncate text to avoid token limits
+    const truncatedText = text.slice(0, 4000);
+    
+    // Use Groq to generate a semantic summary that acts as our embedding proxy
+    const response = await groq.chat.completions.create({
+      model: 'llama-3.1-8b-instant',
+      messages: [
+        {
+          role: 'system',
+          content: 'You are a text embedding generator. Create a dense vector representation of the input text by extracting key semantic concepts, entities, and context. Output ONLY a comma-separated list of 20-30 descriptive keywords/phrases that capture the semantic meaning.'
+        },
+        {
+          role: 'user',
+          content: `Generate semantic embedding keywords for:\n\n${truncatedText}`
+        }
+      ],
+      temperature: 0.1,
+      max_tokens: 500
+    });
+
+    const embeddingText = response.choices[0].message.content;
+    
+    // Convert keywords to a simple vector (this is a workaround since Groq doesn't have embeddings)
+    // In production, use OpenAI, Cohere, or HuggingFace for proper embeddings
+    const keywords = embeddingText.split(',').map(k => k.trim().toLowerCase());
+    
+    // Create a sparse vector representation (simplified)
+    return {
+      keywords,
+      text: truncatedText,
+      metadata: {
+        generatedAt: new Date().toISOString(),
+        model: 'llama-3.1-8b-instant',
+        originalLength: text.length
+      }
+    };
+  } catch (error) {
+    console.error('Error generating embedding:', error);
+    throw new Error(`Failed to generate embedding: ${error.message}`);
+  }
+}
+
+/**
+ * Create or get a collection for a document
+ */
+export async function getOrCreateCollection(documentId) {
+  try {
+    const collectionName = `doc_${documentId}`;
+    
+    console.log(`[Chroma] Getting/Creating collection: ${collectionName}`);
+    
+    // Try to get existing collection
+    try {
+      const collection = await client.getCollection({
+        name: collectionName,
+        metadata: { documentId }
+      });
+      console.log(`[Chroma] Found existing collection: ${collectionName}`);
+      return collection;
+    } catch (e) {
+      // Collection doesn't exist, create it
+      console.log(`[Chroma] Creating new collection: ${collectionName}`);
+    }
+    
+    const collection = await client.createCollection({
+      name: collectionName,
+      metadata: { 
+        documentId,
+        createdAt: new Date().toISOString(),
+        type: 'document_chunks'
+      }
+    });
+    
+    console.log(`[Chroma] Created collection: ${collectionName}`);
+    return collection;
+  } catch (error) {
+    console.error(`[Chroma] Error with collection ${documentId}:`, error);
+    throw new Error(`Failed to create/get collection: ${error.message}`);
+  }
+}
+
+/**
+ * Store document chunks with embeddings in Chroma
+ */
+export async function storeDocumentChunks(documentId, chunks) {
+  try {
+    console.log(`[Chroma] Storing ${chunks.length} chunks for document ${documentId}`);
+    
+    const collection = await getOrCreateCollection(documentId);
+    
+    const ids = [];
+    const documents = [];
+    const metadatas = [];
+    const embeddings = [];
+    
+    for (let i = 0; i < chunks.length; i++) {
+      const chunk = chunks[i];
+      const chunkId = `chunk_${documentId}_${i}`;
+      
+      console.log(`[Chroma] Processing chunk ${i + 1}/${chunks.length}`);
+      
+      // Generate embedding for this chunk
+      const embedding = await generateEmbedding(chunk);
+      
+      ids.push(chunkId);
+      documents.push(chunk);
+      metadatas.push({
+        documentId,
+        chunkIndex: i,
+        totalChunks: chunks.length,
+        keywords: embedding.keywords.join(','),
+        generatedAt: embedding.metadata.generatedAt,
+        originalLength: embedding.metadata.originalLength
+      });
+      
+      // For Chroma, we need actual vectors. Since Groq doesn't provide embeddings,
+      // we'll use a simple bag-of-words approach with keyword frequencies
+      const vector = createSimpleVector(embedding.keywords);
+      embeddings.push(vector);
+    }
+    
+    // Add all chunks to collection
+    await collection.add({
+      ids,
+      documents,
+      metadatas,
+      embeddings
+    });
+    
+    console.log(`[Chroma] Successfully stored ${chunks.length} chunks`);
+    
+    return {
+      documentId,
+      chunksStored: chunks.length,
+      collectionName: `doc_${documentId}`
+    };
+  } catch (error) {
+    console.error(`[Chroma] Error storing chunks for ${documentId}:`, error);
+    throw new Error(`Failed to store document chunks: ${error.message}`);
+  }
+}
+
+/**
+ * Create a simple vector from keywords (bag-of-words style)
+ * This is a simplified approach - in production, use proper embeddings
+ */
+function createSimpleVector(keywords) {
+  // Create a vocabulary of common words
+  const vocabulary = new Set([
+    'budget', 'funding', 'allocation', 'expenditure', 'revenue', 'tax',
+    'policy', 'regulation', 'legislation', 'law', 'compliance', 'governance',
+    'infrastructure', 'transportation', 'roads', 'utilities', 'public',
+    'education', 'schools', 'students', 'teachers', 'learning', 'academic',
+    'healthcare', 'medical', 'hospital', 'clinic', 'patient', 'treatment',
+    'environment', 'climate', 'pollution', 'conservation', 'sustainability',
+    'economic', 'development', 'growth', 'employment', 'jobs', 'workforce',
+    'community', 'residents', 'citizens', 'population', 'demographics',
+    'emergency', 'safety', 'security', 'police', 'fire', 'disaster',
+    'technology', 'digital', 'innovation', 'data', 'smart', 'automation',
+    'housing', 'housing', 'homeless', 'affordable', 'rent', 'development'
+  ]);
+  
+  // Create a simple 50-dimensional vector
+  const vector = new Array(50).fill(0);
+  
+  // Fill vector based on keyword matches
+  keywords.forEach((keyword, idx) => {
+    const position = idx % 50;
+    vector[position] += 0.5; // Boost for each keyword
+    
+    // Add extra weight if keyword matches vocabulary
+    if (vocabulary.has(keyword.toLowerCase())) {
+      vector[position] += 0.5;
+    }
+  });
+  
+  // Normalize vector
+  const magnitude = Math.sqrt(vector.reduce((sum, val) => sum + val * val, 0));
+  return magnitude > 0 ? vector.map(v => v / magnitude) : vector;
+}
+
+/**
+ * Search for similar chunks in a document collection
+ */
+export async function searchSimilarChunks(documentId, query, topK = 5) {
+  try {
+    console.log(`[Chroma] Searching in document ${documentId} for: "${query}"`);
+    
+    const collectionName = `doc_${documentId}`;
+    
+    // Check if collection exists
+    let collection;
+    try {
+      collection = await client.getCollection({
+        name: collectionName,
+        metadata: { documentId }
+      });
+    } catch (e) {
+      console.error(`[Chroma] Collection not found: ${collectionName}`);
+      throw new Error(`No vector data found for document ${documentId}. Please re-upload the document.`);
+    }
+    
+    // Generate embedding for the query
+    const queryEmbedding = await generateEmbedding(query);
+    const queryVector = createSimpleVector(queryEmbedding.keywords);
+    
+    // Perform similarity search
+    const results = await collection.query({
+      queryEmbeddings: [queryVector],
+      nResults: topK,
+      include: ['documents', 'metadatas', 'distances']
+    });
+    
+    console.log(`[Chroma] Found ${results.documents[0]?.length || 0} similar chunks`);
+    
+    // Format results
+    const formattedResults = results.documents[0].map((doc, idx) => ({
+      text: doc,
+      metadata: results.metadatas[0][idx],
+      distance: results.distances[0][idx],
+      relevanceScore: Math.max(0, 1 - results.distances[0][idx])
+    }));
+    
+    return formattedResults;
+  } catch (error) {
+    console.error(`[Chroma] Search error for ${documentId}:`, error);
+    throw new Error(`Search failed: ${error.message}`);
+  }
+}
+
+/**
+ * Delete a document's collection
+ */
+export async function deleteDocumentCollection(documentId) {
+  try {
+    const collectionName = `doc_${documentId}`;
+    console.log(`[Chroma] Deleting collection: ${collectionName}`);
+    
+    await client.deleteCollection({
+      name: collectionName
+    });
+    
+    console.log(`[Chroma] Deleted collection: ${collectionName}`);
+    return true;
+  } catch (error) {
+    console.error(`[Chroma] Error deleting collection ${documentId}:`, error);
+    // Don't throw - collection might not exist
+    return false;
+  }
+}
+
+/**
+ * Check Chroma DB connection and health
+ */
+export async function checkChromaHealth() {
+  try {
+    const heartbeat = await client.heartbeat();
+    console.log('[Chroma] Health check passed:', heartbeat);
+    return { status: 'healthy', details: heartbeat };
+  } catch (error) {
+    console.error('[Chroma] Health check failed:', error);
+    return { status: 'unhealthy', error: error.message };
+  }
+}
+
+/**
+ * Get collection statistics
+ */
+export async function getCollectionStats(documentId) {
+  try {
+    const collectionName = `doc_${documentId}`;
+    const collection = await client.getCollection({
+      name: collectionName,
+      metadata: { documentId }
+    });
+    
+    const count = await collection.count();
+    
+    return {
+      documentId,
+      collectionName,
+      chunkCount: count,
+      exists: true
+    };
+  } catch (error) {
+    return {
+      documentId,
+      collectionName: `doc_${documentId}`,
+      chunkCount: 0,
+      exists: false,
+      error: error.message
+    };
+  }
+}
+
+export default {
+  generateEmbedding,
+  getOrCreateCollection,
+  storeDocumentChunks,
+  searchSimilarChunks,
+  deleteDocumentCollection,
+  checkChromaHealth,
+  getCollectionStats
+};
