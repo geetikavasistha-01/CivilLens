@@ -1,4 +1,5 @@
 # CivilLens - AI-Powered Civic Document Intelligence Platform
+<img width="1680" height="885" alt="Screenshot 2026-06-05 at 7 58 01 PM" src="https://github.com/user-attachments/assets/669e628b-f871-4e5d-84d7-750a4da42e41" />
 
 A comprehensive frontend prototype for understanding government documents through AI-powered analysis, visualization, and natural language queries.
 
@@ -21,6 +22,8 @@ A comprehensive frontend prototype for understanding government documents throug
 - Quick statistics cards (Documents Uploaded, Entities Extracted, Queries Asked)
 - Recent activity feed
 - Clean, data-driven interface
+- <img width="1680" height="917" alt="Screenshot 2026-06-05 at 8 00 04 PM" src="https://github.com/user-attachments/assets/49ff3855-d38a-4b94-915e-08ab8c182ee7" />
+
 
 ### 📤 Document Upload
 - Drag-and-drop file upload zone
@@ -28,6 +31,7 @@ A comprehensive frontend prototype for understanding government documents throug
 - File size validation (50MB limit)
 - Real-time upload progress bars
 - Simulated processing pipeline with status transitions
+  <img width="1680" height="914" alt="Screenshot 2026-06-05 at 7 59 42 PM" src="https://github.com/user-attachments/assets/c78ff82a-6458-4a67-90f1-5fa50a7fd11c" />
 
 ### 📈 Document Explorer
 Three comprehensive tabs for document analysis:
@@ -45,12 +49,21 @@ Three comprehensive tabs for document analysis:
 - Relationship edges (ALLOCATES, GOVERNS, FUNDED BY)
 - Click-to-inspect node details
 - Color-coded entity types
+  <img width="1346" height="887" alt="Screenshot 2026-06-05 at 8 00 54 PM" src="https://github.com/user-attachments/assets/2f5c4de3-cb00-4fd8-8678-fdbe4a402c7c" />
+
 
 #### Extracted Entities
 - Structured table with entity information
 - Confidence score visualization (0.0-1.0)
 - Entity categorization (Department, Program, Policy, Budget)
 - Source page references
+- <img width="1187" height="624" alt="Screenshot 2026-06-05 at 8 01 30 PM" src="https://github.com/user-attachments/assets/4e115329-9d2a-438b-b333-85a88e237f34" />
+<img width="1187" height="624" alt="Screenshot 2026-06-05 at 8 01 30 PM" src="https://github.com/user-attachments/assets/ed87ae60-516b-4074-a357-43ff81f40f7e" />
+<img width="1199" height="677" alt="Screenshot 2026-06-05 at 8 01 48 PM" src="https://github.com/user-attachments/assets/22fe8131-e673-4ce2-a3ba-195663a3e9ca" />
+<img width="1198" height="651" alt="Screenshot 2026-06-05 at 8 01 58 PM" src="https://github.com/user-attachments/assets/3b32530b-a5ac-438d-842b-f8356111e979" />
+
+
+
 
 ### 💬 Q&A Chat Interface
 - Full-page conversational UI
