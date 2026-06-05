@@ -58,12 +58,8 @@ Three comprehensive tabs for document analysis:
 - Entity categorization (Department, Program, Policy, Budget)
 - Source page references
 - <img width="1187" height="624" alt="Screenshot 2026-06-05 at 8 01 30 PM" src="https://github.com/user-attachments/assets/4e115329-9d2a-438b-b333-85a88e237f34" />
-<img width="1187" height="624" alt="Screenshot 2026-06-05 at 8 01 30 PM" src="https://github.com/user-attachments/assets/ed87ae60-516b-4074-a357-43ff81f40f7e" />
-<img width="1199" height="677" alt="Screenshot 2026-06-05 at 8 01 48 PM" src="https://github.com/user-attachments/assets/22fe8131-e673-4ce2-a3ba-195663a3e9ca" />
+
 <img width="1198" height="651" alt="Screenshot 2026-06-05 at 8 01 58 PM" src="https://github.com/user-attachments/assets/3b32530b-a5ac-438d-842b-f8356111e979" />
-
-
-
 
 ### 💬 Q&A Chat Interface
 - Full-page conversational UI
